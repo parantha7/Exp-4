@@ -1,10 +1,52 @@
 # Exp - 4 HOSPITAL MANAGEMENT SYSTEM
 
 # AIM:
+To develop the Hospital management System using Star UML tool.
 
 # SRS (Procedure):
+1. Appointment, Vitals, and Doctor Consultation Procedure This phase covers patient entry,
+preparation, and core medical services:
+Entry: The Patient initiates the process by BOOKS APPOINTMENT with the RECEPTIONIST.
+Triage: The Patient then proceeds to the NURSE, who CHECKS HEALTH STATUS OR VITALS.
+Consultation: The Patient is then TAKES TO THE DOC and subsequently GETS TREATED by the
+DOCTOR.
+Documentation: After treatment, the DOCTOR UPDATES STAUS (status) information (likely recording
+the diagnosis or next steps).
+2. Medication and Billing Finalization Procedure This phase handles prescriptions, payment
+processing, and system finalization:
+Payment Details: Early in the flow, the Patient SENDS PAYMENT DETAILS to the PHARMACIST (as
+shown in the diagram).
+Medication: The Patient then GETS MEDICINE from the PHARMACIST.
+Billing Information: The PHARMACIST calculates the total cost (including medication) and PASSES
+AMT INFO (amount information) to the RECEPTIONIST.
+Finalization: The procedure concludes when the Patient PAYS BILL to the RECEPTIONIST
 
 # DIAGRAMS:
-(upload all 6 diagrams)
+# USECASE DIAGRAM
+
+<img width="1251" height="1032" alt="image" src="https://github.com/user-attachments/assets/eb40905e-2958-4417-8045-06dfabcc2ce5" />
+
+
+# CLASS DIAGRAM
+
+
+
+# SEQUENCE DIAGRAM
+
+
+
+# PACKAGE DIAGRAM
+
+
+
+# COMMUNICATION DIARAM
+
+
+
+# ACTIVITY DIAGRAM
+
+
 
 # RESULT:
+Thus the Hospital management System project was executed and the output was verified.
+
