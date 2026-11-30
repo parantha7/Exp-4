@@ -37,6 +37,8 @@ Finalization: The procedure concludes when the Patient PAYS BILL to the RECEPTIO
 
 # PACKAGE DIAGRAM
 
+<img width="1216" height="995" alt="image" src="https://github.com/user-attachments/assets/731b308f-435b-46de-92ed-b6a52efdb7fe" />
+
 
 
 # COMMUNICATION DIARAM
@@ -45,6 +47,7 @@ Finalization: The procedure concludes when the Patient PAYS BILL to the RECEPTIO
 
 # ACTIVITY DIAGRAM
 
+<img width="1187" height="1003" alt="image" src="https://github.com/user-attachments/assets/7736d20f-99e1-463c-bad0-f7756a880109" />
 
 
 # RESULT:
