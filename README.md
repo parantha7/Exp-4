@@ -1,3 +1,6 @@
+# Name : PARANTHAMAN S
+# Reg.No : 212224040232
+
 # Exp - 4 HOSPITAL MANAGEMENT SYSTEM
 
 # AIM:
@@ -28,11 +31,13 @@ Finalization: The procedure concludes when the Patient PAYS BILL to the RECEPTIO
 
 
 # CLASS DIAGRAM
+<img width="1228" height="1010" alt="image" src="https://github.com/user-attachments/assets/2edab191-6a72-4c51-b09f-2bcda3424214" />
 
 
 
 # SEQUENCE DIAGRAM
 
+<img width="1232" height="1008" alt="image" src="https://github.com/user-attachments/assets/7777ba02-7979-47fa-a2a6-a51fa2ca569b" />
 
 
 # PACKAGE DIAGRAM
