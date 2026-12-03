@@ -46,7 +46,7 @@ Finalization: The procedure concludes when the Patient PAYS BILL to the RECEPTIO
 
 
 
-# COMMUNICATION DIARAM
+# COMMUNICATION DIAGRAM
 
 <img width="1211" height="1007" alt="image" src="https://github.com/user-attachments/assets/cb006a73-8201-4d6f-a9f3-485509ff769e" />
 
